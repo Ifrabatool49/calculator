@@ -1,0 +1,15 @@
+[
+    {
+      "title": "Portfolio Website",
+      "description": "A responsive personal portfolio using HTML, CSS, Bootstrap, and JS."
+    },
+    {
+      "title": "E-commerce Store",
+      "description": "Online shopping platform with cart and payment integration."
+    },
+    {
+      "title": "Blog Application",
+      "description": "Dynamic blog system using Node.js, Express, and MongoDB."
+    }
+  ]
+  
